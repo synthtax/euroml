@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T22:42:41.735258",
-  "next_draw": "2026-12-25",
-  "trained_on": "1068 draws (post-Sept 2016)",
+  "generated": "2026-12-25T22:24:01.531778",
+  "next_draw": "2026-12-29",
+  "trained_on": "1069 draws (post-Sept 2016)",
   "sequence_length": 100,
   "ensemble": {
     "main_numbers": [
@@ -12,11 +12,11 @@
       42
     ],
     "main_probabilities": [
-      0.2432,
-      0.243,
-      0.2403,
-      0.2401,
-      0.2395
+      0.2423,
+      0.2421,
+      0.2399,
+      0.2393,
+      0.2389
     ],
     "main_uncertainty": [
       0.0,
@@ -30,8 +30,8 @@
       3
     ],
     "lucky_star_probabilities": [
-      0.2862,
-      0.2829
+      0.2848,
+      0.2832
     ],
     "lucky_star_uncertainty": [
       0.0,
@@ -47,10 +47,10 @@
       48
     ],
     "main_probabilities": [
-      0.2536,
-      0.2501,
-      0.2481,
-      0.2472,
+      0.253,
+      0.2503,
+      0.2483,
+      0.2475,
       0.2472
     ],
     "main_uncertainty": [
@@ -65,8 +65,8 @@
       3
     ],
     "lucky_star_probabilities": [
-      0.292,
-      0.2902
+      0.2917,
+      0.2905
     ],
     "lucky_star_uncertainty": [
       0.0,
@@ -82,11 +82,11 @@
       42
     ],
     "main_probabilities": [
-      0.2429,
-      0.2379,
-      0.2373,
-      0.2363,
-      0.2359
+      0.2416,
+      0.2354,
+      0.2348,
+      0.2348,
+      0.2343
     ],
     "main_uncertainty": [
       0.0,
@@ -102,8 +102,8 @@
       6
     ],
     "lucky_star_probabilities": [
-      0.2823,
-      0.2822
+      0.281,
+      0.2802
     ],
     "lucky_star_uncertainty": [
       0.0,
