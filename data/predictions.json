@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T22:24:01.531778",
-  "next_draw": "2026-12-29",
+  "generated": "2026-12-29T23:00:00.944975",
+  "next_draw": "2027-01-01",
   "trained_on": "1069 draws (post-Sept 2016)",
   "sequence_length": 100,
   "ensemble": {
